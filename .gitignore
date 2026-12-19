@@ -1,0 +1,15 @@
+# Local runtime data — never commit user videos, job records, caches or secrets
+jobs/
+outputs/
+inputs/
+test-results/
+dist/
+tmp*/
+*.log
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+.DS_Store
+Thumbs.db

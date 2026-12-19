@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "HappyWan video generation",
+    "description": "Adds a video studio to the sidebar. Verified HappyWan support covers text/image/first-frame/last-frame generation, continuation (merged or new clip only), and video editing. Experimental adapters add Volcengine Ark Seedance and Alibaba Bailian Wan, each requiring its own key and not yet verified with a real key. Supports drag-and-drop, continuing from history, live progress, local playback, download, and deletion.",
+    "detail": "docs/DETAIL.md"
+  }
+}

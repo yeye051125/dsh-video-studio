@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="hwvIconFrame" x1="5" y1="8" x2="31" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4d9fff"/>
+      <stop offset="1" stop-color="#48c9b0"/>
+    </linearGradient>
+    <linearGradient id="hwvIconPlay" x1="15" y1="13" x2="25" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb454"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="8" width="26" height="20" rx="5" fill="none" stroke="url(#hwvIconFrame)" stroke-width="2.2"/>
+  <path d="M10.6 12.2v11.6M25.4 12.2v11.6" fill="none" stroke="url(#hwvIconFrame)" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+  <path d="M15.1 13.45v9.1c0 .82.9 1.32 1.6.9l7.25-4.55c.64-.4.64-1.34 0-1.74L16.7 12.55c-.7-.42-1.6.08-1.6.9z" fill="url(#hwvIconPlay)"/>
+</svg>
